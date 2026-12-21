@@ -1,0 +1,13 @@
+{
+  "name": "product-crud-api",
+  "version": "1.0.0",
+  "description": "Product CRUD API built with Express.js using in-memory storage",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}
